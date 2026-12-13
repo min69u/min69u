@@ -55,17 +55,7 @@
 <div align="left">
 
 <!-- Music Stuff -->
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://lastfm-playing-embed.netlify.app/.netlify/functions/image?user=coudleRose&amp;theme=dark">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://lastfm-playing-embed.netlify.app/.netlify/functions/image?user=coudleRose&amp;theme=light">
-  <img
-    src="https://lastfm-playing-embed.netlify.app/.netlify/functions/image?user=coudleRose&amp;theme=light"
-    alt="My Last.fm">
-</picture>
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=vu79g3i6d2et0gvlnt08v42uw&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 [![Last.fm](https://img.shields.io/badge/coudleRose-profile?style=for-the-badge&logo=lastdotfm&logoColor=white&label=last.fm&labelColor=21262d&color=d51007)](https://www.last.fm/user/coudleRose)
 <!-- LastFM Scrobbles -->
